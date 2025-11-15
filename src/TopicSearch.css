@@ -1,0 +1,32 @@
+.topic-search-container {
+  font-family: Arial, sans-serif;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.search-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; 
+}
+.topic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.topic-card {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+.topic-card h3 { margin: 0 0 5px 0; }
+.topic-card p { margin: 0; font-size: 14px; color: #666; }
+.no-topics-found { color: #888; text-align: center; }
